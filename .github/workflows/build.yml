@@ -6,7 +6,7 @@ on:
     branches: [main]
 
 env:
-  IMAGE_NAME: ${{ github.repository_owner }}/ling33-llamacpp
+  IMAGE_NAME: habib0x0/ling33-llamacpp
 
 jobs:
   build:
