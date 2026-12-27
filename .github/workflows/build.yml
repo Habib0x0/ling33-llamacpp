@@ -49,6 +49,7 @@ jobs:
           build-args: |
             CUDA_VERSION=12.8.1
             UBUNTU_VERSION=24.04
+            CUDA_DOCKER_ARCH=90
           annotations: |
             org.opencontainers.image.source=https://github.com/XylolabsInc/llama.cpp
             org.opencontainers.image.description=llama.cpp ling-3.3 branch (BailingMoE3) CUDA server image for HF Inference Endpoints
